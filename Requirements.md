@@ -18,4 +18,4 @@ The below tools are supplied by default with most Linux distributions. macOS, BS
 * grep
 * cat
 
-It is also recommended you install [Screen] so you don't have to keep your Terminal open once the Toolkit is running, and it makes it easier for running multiple scans at once.
+It is also recommended you install Screen so you don't have to keep your Terminal open once the Toolkit is running, and it makes it easier for running multiple scans at once.
