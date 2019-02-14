@@ -1,4 +1,6 @@
-The IP-Travellers Toolkit requires the below applications in order to operate:
+The IP-Travellers Toolkit is primarily designed for use on Linux, although all scripts should run on macOS, BSD(Free/Open/Net/Dragonfly) and Solaris if you add the path to applications into the script (e.g. change all instances of 'masscan' in each script to '/usr/local/etc/masscan' for it to work on FreeBSD).
+
+The Toolkit requires the below applications in order to operate:
 
 * python 2.7+
 * masscan 
