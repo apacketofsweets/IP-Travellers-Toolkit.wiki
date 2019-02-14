@@ -12,6 +12,12 @@ This Toolkit is designed for use in performing risk assessments, Internet vulner
 
 ### IMPORTANT! Read the Wiki before running the Toolkit.
 
+## Wiki:
+
+* [Requirements](https://github.com/apacketofsweets/IP-Travellers-Toolkit/wiki/Requirements)
+* [Instructions for use](https://github.com/apacketofsweets/IP-Travellers-Toolkit/wiki/Instructions-for-use)
+* [Disclaimer](https://github.com/apacketofsweets/IP-Travellers-Toolkit/wiki/Disclaimer)
+
 ## Modules
 
 ### VNC 
@@ -32,9 +38,3 @@ Scans for Redis servers on TCP port 9200 and identifies openly accessible server
 ### Emby
 
 ### WordPress
-
-## Wiki:
-
-* [Requirements](https://github.com/apacketofsweets/IP-Travellers-Toolkit/wiki/Requirements)
-* [Instructions for use](https://github.com/apacketofsweets/IP-Travellers-Toolkit/wiki/Instructions-for-use)
-* [Disclaimer](https://github.com/apacketofsweets/IP-Travellers-Toolkit/wiki/Disclaimer)
