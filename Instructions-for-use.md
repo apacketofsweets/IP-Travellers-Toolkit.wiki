@@ -14,7 +14,17 @@ Example range input is `90.0.0.0/8` - this will scan every IP in that range
 
 To scan the entire Internet enter `0.0.0.0/0` (This will take a LONG time on standard connections)
 
-**TIP!** To stop the script midway through an IP range scan, quit the script in the usual manner (Ctrl+X on most systems, then re-run the script and enter the loopback IP 127.0.0.1 so the script looks for servers on the IP addresses it detected in the last scan. This is a way of running a quick scan without waiting days/weeks.
+## Results
+
+All Positive and Negative results will be saved in log files in the `Results `directory, which is also used by the Toolkit for temporary files, which are written to disk for small periods of time before deletion. 
+
+Scripts such as VNC will save an addition log file (vnc-log.txt) and screenshots in the form of .jpgs to the `Results` directory.
+
+## Tips for use
+
+**1** - Most scans will take hours/days/weeks to complete depending on how big the IP range you're scanning is and how fast your Internet connection is. To keep the session open, it's highly recommended you install and use [Screen] so you don't have to keep your Terminal open, and it makes it easier for running multiple scans at once.
+
+**2** - To stop the script midway through an IP range scan, quit the script in the usual manner (Ctrl+X on most systems, then re-run the script and enter the loopback IP 127.0.0.1 so the script looks for servers on the IP addresses it detected in the last scan. This is a way of running a quick scan without waiting days/weeks.
 
 ## Example successful match log entry
 $ cat emby-positives.log POSITIVE MATCH: There is an accessible Emby server at 192.168.0.4
