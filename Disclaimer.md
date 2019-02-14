@@ -1,0 +1,3 @@
+This Toolkit is designed for use in performing risk assessments, Internet vulnerability research and red-team penetration testing exercises.
+
+While the Toolkit does not perform any exploits on remote systems, it does identify potentially vulnerable services that could lead to exploitation. Use this information responsibly, and in-keeping with all your local laws as well as Internet-etiquette (i.e. don't be a dick).
