@@ -1,4 +1,12 @@
 Correctly defined $WORKINGDIR variable in the script itself
-* masscan installed on the host system
-* wget installed on the host system
-* grep installed on the host system
+* bash*
+* python 2.7+
+* masscan 
+* vncsnapshot
+* sudo*
+* perl*
+* wget* 
+* grep* 
+* cat*
+
+* Tool is supplied by default with most Linux distributions. macOS, BSD and Solaris variants may vary, but generally do supply these tools by default too.
