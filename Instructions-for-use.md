@@ -22,7 +22,7 @@ Scripts such as VNC will save an addition log file (vnc-log.txt) and screenshots
 
 ## Tips for use
 
-**1** - Most scans will take hours/days/weeks to complete depending on how big the IP range you're scanning is and how fast your Internet connection is. To keep the session open, it's highly recommended you install and use [Screen] so you don't have to keep your Terminal open, and it makes it easier for running multiple scans at once.
+**1** - Most scans will take hours/days/weeks to complete depending on how big the IP range you're scanning is and how fast your Internet connection is. To keep the session open, it's highly recommended you install and use Screen so you don't have to keep your Terminal open, and it makes it easier for running multiple scans at once.
 
 **2** - To stop the script midway through an IP range scan, quit the script in the usual manner (Ctrl+X on most systems, then re-run the script and enter the loopback IP 127.0.0.1 so the script looks for servers on the IP addresses it detected in the last scan. This is a way of running a quick scan without waiting days/weeks.
 
