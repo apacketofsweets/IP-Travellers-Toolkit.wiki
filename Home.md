@@ -14,6 +14,7 @@ This Toolkit is designed for use in performing risk assessments, Internet vulner
 
 ## Wiki:
 
+* [Modules](https://github.com/apacketofsweets/IP-Travellers-Toolkit/wiki/Modules)
 * [Requirements](https://github.com/apacketofsweets/IP-Travellers-Toolkit/wiki/Requirements)
 * [Instructions for use](https://github.com/apacketofsweets/IP-Travellers-Toolkit/wiki/Instructions-for-use)
 * [Disclaimer](https://github.com/apacketofsweets/IP-Travellers-Toolkit/wiki/Disclaimer)
