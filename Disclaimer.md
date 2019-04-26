@@ -10,4 +10,4 @@ Also, a quick note on the legality of some of the read-only interactions the Too
 
 From an unauthorised access perspective, these systems are publicly available and have had steps taken by its administrator to make it public (i.e. add port forwarding rules, disabling authentication etc.) then we can only assume that its owners have deliberately wanted their server to be open to anyone - much in the same way as a HTTP/HTTPS web server. 
 
-That said, if you do find a service that you believe should not be open to the Internet, be a good guy and report it to its owner (or their ISP as listed in the Whois listing for their IP) so they can evaluate whether they need to take that system off the public Internet..
+That said, if you do find a service that you believe should not be open to the Internet, be a good guy and report it to its owner (or their ISP as listed in the Whois listing for their IP) so they can evaluate whether they need to take that system off the public Internet.
