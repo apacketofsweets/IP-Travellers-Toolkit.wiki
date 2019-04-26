@@ -1,4 +1,4 @@
-Find servers running services/applications known to be running without authentication and/or with common vulnerabilities.
+![](https://github.com/apacketofsweets/IP-Travellers-Toolkit/blob/master/screenshot.png)
 
 The IP Traveller's Toolkit is a collection of Shell and Python scripts that allows you to a scan a single IP address, range or the entire Internet for servers running a particular type of service or application. 
 
@@ -9,8 +9,6 @@ Rob Graham's excellent Masscan TCP port scanner is used to scan the Internet/IP 
 This is primarily designed for use on Linux, although all scripts should run on macOS, BSD(Free/Open/Net/Dragonfly) and Solaris if you add the path to applications into the script (e.g. change all instances of 'masscan' in each script to '/usr/local/etc/masscan' for it to work on FreeBSD).
 
 This Toolkit is designed for use in performing risk assessments, Internet vulnerability research and red-team penetration testing excercises.
-
-### IMPORTANT! Read the Wiki before running the Toolkit.
 
 ## Wiki:
 
