@@ -10,6 +10,8 @@ It is advised to `cd` into the IP-Travellers-Toolkit directory before executing 
 
 Once run and a module has been selected, you'll be asked to enter an IP address or range to be scanned.
 
+You also need to set a rate to scan at. A slow rate would be 10 packets per second, whereas a fast one will be 10000.
+
 Example range input is `90.0.0.0/8` - this will scan every IP in that range
 
 To scan the entire Internet enter `0.0.0.0/0` (This will take a LONG time on standard connections)
