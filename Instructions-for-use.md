@@ -20,6 +20,14 @@ All Positive and Negative results will be saved in log files in the `Results `di
 
 Scripts such as VNC will save an addition log file (vnc-log.txt) and screenshots in the form of .jpgs to the `Results` directory.
 
+## Exclude list
+
+You and/or your ISP will almost certainly receive many abuse reports from people who claim your scans are malicious. To appease their concerns, and to avoid your IP address range from being blacklisted, you can add an IP address or range to an Exclude list.
+
+This is located within the Results directory, inside exclude.txt. The Exclude list will accept single IP addresses as well as ranges.
+
+By default `255.255.255.255` is in the exclude list, it is recommended this stays in as without it you won't be able to scan the `0.0.0.0/0` subnet (i.e. the whole Internet). This is a restriction added by Masscan.
+
 ## Tips for use
 
 **1** - Most scans will take hours/days/weeks to complete depending on how big the IP range you're scanning is and how fast your Internet connection is. To keep the session open, it's highly recommended you install and use [Screen](https://linux.die.net/man/1/screen) so you don't have to keep your Terminal open, and it makes it easier for running multiple scans at once.
